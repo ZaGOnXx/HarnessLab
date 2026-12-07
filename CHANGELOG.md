@@ -1,5 +1,12 @@
 # Versionshistorik / Release notes
 
+## 0.2.6 — 2026-12-07
+
+- Kabelkorten visar färgmarkeringar, även tvåfärgade, och tydligare uppdelning av märkning, sträcka, area och kaplängd.
+- Rutan vid en punkt visar alltid den punkten först, t.ex. N6 → N8 och N6 → N1. Samma ordning används i högerlistan när punkten är vald.
+- PDF-ritningen får samma kortlayout; lagrade Från/Till och kaplistans kolumner behålls.
+- 27 automatiserade tester godkända lokalt.
+
 ## 0.2.5 — 2026-12-07
 
 - Hela informationskortet, inklusive textraderna, väljer kortets kabelgrupp.
