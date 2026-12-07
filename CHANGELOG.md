@@ -1,5 +1,9 @@
 # Versionshistorik / Release notes
 
+## 0.2.3 — 2026-12-07
+
+- Tydligare kabelknappar: Redigera på kortet, Lägg till kabel för nya kablar och Spara ändringar under redigering. Även uppdaterat på engelska.
+
 ## 0.2.2 — 2026-12-07
 
 - En enda topprad med menyer, projektnamn och revision.
