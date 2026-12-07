@@ -1,5 +1,14 @@
 # Versionshistorik / Release notes
 
+## 0.2.5 — 2026-12-07
+
+- Hela informationskortet, inklusive textraderna, väljer kortets kabelgrupp.
+- Sök i aktuell lista på märkning, från/till, färg och area; rensa med krysset.
+- Klick på tom rityta i markeringsläget visar alla kablar och rensar sökningen.
+- Kabelklick markerar vägen; Redigera eller Lägg till kabel öppnar formuläret.
+- Korten kan fortfarande dras via sin text.
+- 26 automatiserade tester godkända lokalt.
+
 ## 0.2.4 — 2026-12-07
 
 - Klick på segment visar endast kablar som passerar segmentet.

@@ -27,6 +27,8 @@ Fysiska längder anges separat från ritningens placering. Att flytta en punkt �
 
 Klicka på ett segment för att se bara kablar som passerar det. Klicka på en punkt eller informationsruta för att se kablar som börjar eller slutar där. Högerpanelens rubrik visar vilken del listan gäller. **Visa alla kablar** återställer hela listan. Exporterna innehåller fortfarande hela projektet.
 
+Hela informationskortet går att välja, även via textraderna. Sökfältet filtrerar den aktuella listan på märkning, punkt, färg och area. Klick på tom rityta i markeringsläget återställer alla kablar och rensar sökningen. Klick på en kabel i listan markerar vägen; Redigera öppnar formuläret. Lägg till kabel öppnar formuläret för en ny kabel.
+
 ## Lokala projektfiler
 
 **Exportera → Projektfil (.hlab)** sparar en komplett projektfil. **Projekt → Öppna lokal fil** öppnar en fil från datorn eller mobilens filhanterare. Även tidigare `.harnesslab`- och `.json`-filer accepteras.
