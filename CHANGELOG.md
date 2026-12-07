@@ -1,5 +1,16 @@
 # Versionshistorik / Release notes
 
+## 0.2.1 — 2026-12-07
+
+- Menyrad: Arkiv, Redigera, Visa, Rita, Kablar och Hjälp.
+- Kompakt verktygsfält med ikoner och mer plats för ritningen.
+- Tydlig Rev.-etikett samt egenskaper för vald punkt, segment eller kabel.
+- Visningslager under Visa; högerpanelen kan stängas.
+- Mobilmeny och utfällbar egenskapspanel.
+- 19 automatiserade tester godkända lokalt, inklusive meny- och mobilkontroller.
+
+English: application menus, compact icon toolbar, larger canvas, contextual properties, explicit revision label and mobile drawers.
+
 ## 0.2.0 — 2026-12-07
 
 - Nytt kompakt CAD-gränssnitt med zoom, panorering, rutnät och flermarkering.

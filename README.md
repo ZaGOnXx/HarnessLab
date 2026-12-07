@@ -4,6 +4,12 @@
 
 HarnessLab är ett CAD-liknande verktyg för att konstruera kabelstammar och ta fram tillverkningsunderlag. Gränssnittet finns på svenska och engelska. Desktop är den primära arbetsplattformen; surfplatta och mobil har också stöd för grundläggande arbete.
 
+## Menyer och arbetsyta
+
+Överst finns **Arkiv · Redigera · Visa · Rita · Kablar · Hjälp**, följt av ett kompakt ikonfält. Projektnamn, **Rev.** och sparstatus visas ovanför ritytan. Vänsterpanelen har ersatts av en större rityta; högerpanelen visar egenskaper för den markerade punkten, segmentet eller kabeln och kan stängas. Informationslager finns under **Visa**. På mobilen används menyknapp och en utfällbar egenskapspanel.
+
+Menyerna stöder piltangenter och Escape. Ctrl/Command+O öppnar en lokal fil och Ctrl/Command+N skapar ett nytt projekt.
+
 ## Arbeta med en stam
 
 1. Välj **Rita stam**, klicka på en punkt och därefter på ritytan. Klicka på ett segment för en förgrening.
