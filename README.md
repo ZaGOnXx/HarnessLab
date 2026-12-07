@@ -23,6 +23,10 @@ Menyerna stöder piltangenter och Escape. Ctrl/Command+O öppnar en lokal fil oc
 
 Fysiska längder anges separat från ritningens placering. Att flytta en punkt ändrar inte kabelns kaplängd. Beräkningen använder den kortaste fysiska vägen genom sammanhängande segment, plus individuell kapmån.
 
+## Filtrera kablar
+
+Klicka på ett segment för att se bara kablar som passerar det. Klicka på en punkt eller informationsruta för att se kablar som börjar eller slutar där. Högerpanelens rubrik visar vilken del listan gäller. **Visa alla kablar** återställer hela listan. Exporterna innehåller fortfarande hela projektet.
+
 ## Lokala projektfiler
 
 **Exportera → Projektfil (.hlab)** sparar en komplett projektfil. **Projekt → Öppna lokal fil** öppnar en fil från datorn eller mobilens filhanterare. Även tidigare `.harnesslab`- och `.json`-filer accepteras.

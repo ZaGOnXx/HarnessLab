@@ -1,5 +1,12 @@
 # Versionshistorik / Release notes
 
+## 0.2.4 — 2026-12-07
+
+- Klick på segment visar endast kablar som passerar segmentet.
+- Klick på en punkt eller informationsruta visar kablar som börjar eller slutar där.
+- Visa alla kablar återställer listan; filtret behålls under redigering.
+- 25 automatiserade tester godkända lokalt.
+
 ## 0.2.3 — 2026-12-07
 
 - Tydligare kabelknappar: Redigera på kortet, Lägg till kabel för nya kablar och Spara ändringar under redigering. Även uppdaterat på engelska.
