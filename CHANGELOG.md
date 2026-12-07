@@ -1,5 +1,13 @@
 # Versionshistorik / Release notes
 
+## 0.2.2 — 2026-12-07
+
+- En enda topprad med menyer, projektnamn och revision.
+- Flytande ritverktyg och sparstatus längst ner ger mer rityta.
+- Fixat kabelrutor som försvann när stammen ritades vidare, exempelvis från N8 till N9 för en kabel N6–N8. Gäller även PDF.
+- Projektegenskaper finns under Arkiv, även på mobilen.
+- 24 automatiserade tester godkända lokalt, inklusive kabelrutornas beständighet och layout i fyra skärmbredder.
+
 ## 0.2.1 — 2026-12-07
 
 - Menyrad: Arkiv, Redigera, Visa, Rita, Kablar och Hjälp.
