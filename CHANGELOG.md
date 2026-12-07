@@ -1,0 +1,19 @@
+# Versionshistorik / Release notes
+
+## 0.2.0 — 2026-12-07
+
+- Nytt kompakt CAD-gränssnitt med zoom, panorering, rutnät och flermarkering.
+- Fysiska segmentlängder oberoende av punktplacering och korrekta kabelvägar.
+- Redigera, duplicera och markera kabelvägar; se kablar genom segment.
+- Flyttbara informationsrutor och separata lager för arbetsvy och PDF.
+- Flera lokala projekt, automatisk sparning och komplett `.hlab`-import/export.
+- Central svensk/engelsk översättning med direkt språkbyte.
+- A4/A3 stående/liggande, separat kaplista och sidnumrerade tillverkningsunderlag.
+- CSV-export och kontroll av frånkopplade kablar före tillverkningsexport.
+- 9 beräkningstester och 8 webbläsartester godkända, inklusive en stam med 80 kablar och riktiga PDF-filer i samtliga format.
+
+English: CAD navigation, physical wire routing, draggable endpoint details, local project files, live Swedish/English UI, A4/A3 manufacturing PDF with a separate cut list, and CSV export. Verified with 17 automated tests.
+
+## 0.1.0
+
+Första PWA-versionen med ritning av kabelstammar och grundläggande kabelhantering.

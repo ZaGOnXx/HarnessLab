@@ -1,1 +1,47 @@
 # HarnessLab
+
+[Öppna HarnessLab / Open HarnessLab](https://harnesslab.zagonxx.workers.dev/)
+
+HarnessLab är ett CAD-liknande verktyg för att konstruera kabelstammar och ta fram tillverkningsunderlag. Gränssnittet finns på svenska och engelska. Desktop är den primära arbetsplattformen; surfplatta och mobil har också stöd för grundläggande arbete.
+
+## Arbeta med en stam
+
+1. Välj **Rita stam**, klicka på en punkt och därefter på ritytan. Klicka på ett segment för en förgrening.
+2. Använd **Markera / flytta** för att dra punkter och informationsrutor. Ctrl/Command-klick markerar flera punkter.
+3. Markera två punkter för att fylla i Från och Till. Lägg till märkning, färg, area och kapmån.
+4. Klicka på en kabel för att markera dess väg. Ett markerat segment visar vilka kablar som passerar det.
+5. Exportera tillverkningsritning via **PDF / utskrift**, eller kaplista via **Exportera**.
+
+Fysiska längder anges separat från ritningens placering. Att flytta en punkt ändrar inte kabelns kaplängd. Beräkningen använder den kortaste fysiska vägen genom sammanhängande segment, plus individuell kapmån.
+
+## Lokala projektfiler
+
+**Exportera → Projektfil (.hlab)** sparar en komplett projektfil. **Projekt → Öppna lokal fil** öppnar en fil från datorn eller mobilens filhanterare. Även tidigare `.harnesslab`- och `.json`-filer accepteras.
+
+Projekt sparas automatiskt i den aktuella webbläsaren. Exportera `.hlab` för säkerhetskopiering och överföring mellan enheter. Automatisk molnsynkronisering ingår inte.
+
+## PDF och CSV
+
+A4/A3, stående eller liggande. PDF-visningen ställs in separat från arbetsvyn. Kaplistan börjar på ett eget blad; projekt, revision, datum och sidnummer finns i underlaget. PDF sparas med webbläsarens utskriftsdialog. CSV använder semikolon och UTF-8. Kablar utan sammanhängande väg måste åtgärdas innan tillverkningsexport.
+
+## Kortkommandon
+
+| Funktion | Kommando |
+| --- | --- |
+| Rita | D |
+| Markera | V |
+| Anpassa vy | F |
+| Panorera | Mellanknapp eller blanksteg + dra; alternativt Panorera-knappen |
+| Zooma | Mushjul eller + / − |
+| Ångra | Ctrl/Command + Z |
+| Gör om | Ctrl/Command + Shift + Z |
+| Spara | Ctrl/Command + S |
+| Radera markerat | Delete |
+
+## English
+
+HarnessLab is a Swedish/English, desktop-first cable harness design PWA. Draw branches, move points independently of physical lengths, manage wires and allowances, highlight wire routes, and export manufacturing drawings and cut lists. Local `.hlab` files transfer complete projects between devices. PDF supports A4/A3 in portrait/landscape with a separate cut-list sheet. Projects autosave within the current browser; export files for backups.
+
+## Projektinformation
+
+Detta publika repo innehåller dokumentation och versionshistorik. Applikationens källkod utvecklas privat. Inga kontakter eller kontaktstift ingår i denna version. Täta ritningar kan behöva manuell placering av informationsrutor. Drift kräver ingen betald databas; kostnadsfri användning omfattas av Cloudflares fria kvoter.
