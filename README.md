@@ -15,7 +15,7 @@ Menyerna stöder piltangenter och Escape. Ctrl/Command+O öppnar en lokal fil oc
 
 ## Arbeta med en stam
 
-1. Välj **Rita stam**, klicka på en punkt och därefter på ritytan. Klicka på ett segment för en förgrening.
+1. Välj **Rita stam**, klicka på en punkt och därefter på ritytan. Markera ett segment, välj **Rita stam** och klicka där utsticket ska sluta. Samma funktion finns via högerklick → **Lägg till utstick**. Ange avstånd från valfri ändpunkt och utstickets längd i måttrutan.
 2. Använd **Markera / flytta** för att dra punkter och informationsrutor. Ctrl/Command-klick markerar flera punkter.
 3. Markera två punkter för att fylla i Från och Till. Lägg till märkning, färg, area och kapmån.
 4. Klicka på en kabel för att markera dess väg. Ett markerat segment visar vilka kablar som passerar det.
@@ -29,7 +29,7 @@ Klicka på ett segment för att se bara kablar som passerar det. Klicka på en p
 
 Hela informationskortet går att välja, även via textraderna. Sökfältet filtrerar den aktuella listan på märkning, punkt, färg och area. Klick på tom rityta i markeringsläget återställer alla kablar och rensar sökningen. Klick på en kabel i listan markerar vägen; Redigera öppnar formuläret. Lägg till kabel öppnar formuläret för en ny kabel.
 
-Kabelkorten visar färgmarkeringar och separata fält för sträcka, area och längd. I en punkts informationsruta visas alltid den punkten först, t.ex. N6 → N8. Detta är visning; kabelns sparade Från/Till och kaplistan ändras inte.
+Informationsrutorna på ritningen visar en rad per kabel med färgmarkering, märkning, sträcka, area och kaplängd. I en punkts informationsruta visas alltid den punkten först, t.ex. N6 → N8. Detta är visning; kabelns sparade Från/Till och kaplistan ändras inte.
 
 ## Lokala projektfiler
 

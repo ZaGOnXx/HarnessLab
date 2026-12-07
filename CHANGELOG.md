@@ -1,5 +1,15 @@
 # Versionshistorik / Release notes
 
+## 0.2.7 — 2026-12-07
+
+- Markera en sträcka och rita ut ett utstick, eller välj Lägg till utstick med högerklick.
+- Gemensam måttruta med avstånd från valfri ändpunkt och fysisk utstickslängd. Förhandsvisning och avbryt ändrar inte projektet.
+- Ursprunglig sträcklängd och befintliga kablars kaplängder bevaras; hela utsticket kan ångras i ett steg.
+- En rad per kabel i ritningens och PDF:ens informationsrutor, med färgmarkeringar kvar.
+- 32 automatiserade tester godkända lokalt (11 beräkningar, 21 webbläsarflöden).
+
+English: measured branch creation from selected segments or context menus; physical length preservation, atomic undo, and one line per cable in drawing/PDF information cards.
+
 ## 0.2.6 — 2026-12-07
 
 - Kabelkorten visar färgmarkeringar, även tvåfärgade, och tydligare uppdelning av märkning, sträcka, area och kaplängd.
