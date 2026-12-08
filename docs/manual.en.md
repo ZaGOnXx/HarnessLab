@@ -47,7 +47,11 @@ The cut length is the shortest connected route measured along the segments, plus
 | **Local** | In the browser you used to draw it. No account is needed. | **File → Save project file (.hlab)**, then open the file on the other device. |
 | **Online** | Private to your account. Registration requires an invitation and email confirmation. | Sign in on the other device and open the project from **My projects**. |
 
-To bring a local project online, sign in, open **⋯** for it in **My projects**, and choose **Copy to my account**. The local original stays on your device. To download an online project, use its **⋯ → Project file (.hlab)** action.
+With a local harness open, choose **File → Save to cloud**. You can also choose **Save to cloud** from its **⋯** menu in **My projects**. Sign in if prompted. When you save from the editor, the original stays on your device and you continue editing the cloud copy, which autosaves from then on. To download an online project, use its **⋯ → Project file (.hlab)** action.
+
+### Organize harnesses in folders
+
+Create a **New folder** in My projects. Local and online folders are separate. Choose **⋯ → Move to folder** on a harness to organize it. Deleting a folder keeps the harnesses and moves them out of the folder.
 
 Online projects autosave about **1.5 seconds after your last change**. Wait for **Saved online** before closing the app or switching devices. If the connection drops, the latest edits are kept in a local recovery copy on that device. Reopen the project there to try syncing again. If there is a conflict, use **File → Save as local copy** to keep both versions and compare them.
 

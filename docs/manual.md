@@ -47,7 +47,11 @@ Kaplängden är den kortaste sammanhängande vägen mätt i millimeter längs se
 | **Lokalt** | I den webbläsare där du ritade. Inget konto krävs. | **Arkiv → Spara projektfil (.hlab)**, öppna sedan filen på den andra enheten. |
 | **Online** | Privat under ditt konto. Registrering kräver inbjudan och e-postbekräftelse. | Logga in på den andra enheten och öppna projektet under **Mina projekt**. |
 
-För att flytta ett lokalt projekt till molnet: logga in, öppna **⋯** vid det lokala projektet i **Mina projekt** och välj **Kopiera till mitt konto**. Originalet ligger kvar lokalt. För att exportera en onlinekopia kan du öppna projektets **⋯ → Projektfil (.hlab)**.
+När en lokal stam är öppen, välj **Arkiv → Spara i molnet**. Du kan också välja **Spara i molnet** i stammens **⋯**-meny i **Mina projekt**. Logga in om du blir ombedd. När du sparar från ritvyn ligger originalet kvar lokalt och du fortsätter redigera molnkopian, som därefter sparas automatiskt. För att exportera en onlinekopia kan du öppna projektets **⋯ → Projektfil (.hlab)**.
+
+### Organisera stammar i mappar
+
+Skapa en **Ny mapp** under Mina projekt. Lokala mappar och onlinemappar hålls isär. Välj **⋯ → Flytta till mapp** på en stam för att sortera den. Om du raderar en mapp behålls stammarna och flyttas ut ur mappen.
 
 Online sparas projektet ungefär **1,5 sekunder efter sista ändringen**. Vänta tills det står **Sparat online** innan du stänger appen eller byter enhet. Om nätet bryts ligger den senaste ändringen kvar i en lokal återställningskopia på den enhet du använde. Öppna projektet igen där för att försöka synka på nytt. Vid en konflikt: välj **Arkiv → Spara som lokal kopia** så att båda versionerna finns kvar och kan jämföras.
 
