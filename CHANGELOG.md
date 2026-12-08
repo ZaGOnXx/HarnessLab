@@ -1,5 +1,43 @@
 # Versionshistorik / Release notes
 
+## 0.2.15 — 2026-12-08
+
+- Privata onlineprojekt med konto via inbjudan, autosparning och skydd mot att en äldre version skriver över en nyare.
+- Onlineprojekt har förhandsvisning, projektinfo och export till `.hlab`. Lokalt arbete utan konto finns kvar.
+- Mobil arbetsyta med bottenmeny och paneler som öppnas nedifrån. Språkval under Inställningar på både mobil och dator.
+
+English: private invite-only online projects with autosave and revision checks, project previews and export, mobile bottom navigation, and shared language settings.
+
+## 0.2.14 — 2026-12-08
+
+- Ny projektöversikt med lokala projekt, filimport och demostam.
+
+English: a new project overview for local projects, file imports, and the demo.
+
+## 0.2.12 — 2026-12-07
+
+- Måtttext följer segmentets riktning i ritvyn och PDF:en. Måttvärdena ändras inte.
+
+English: dimension labels follow segment angles in the drawing and PDF without changing values.
+
+## 0.2.11 — 2026-12-07
+
+- Städa ritningen ger ett automatiskt layoutförslag med förhandsvisning och ångra. Kabelvägar och fysiska mått bevaras.
+
+English: preview and apply an undoable automatic layout without changing wire routes or physical dimensions.
+
+## 0.2.10 — 2026-12-07
+
+- Zooma och panorera med två fingrar på pekskärm.
+
+English: two-finger pinch and pan on touchscreens.
+
+## 0.2.8 — 2026-12-07
+
+- Redigerbar demostam med 50 kablar, med stöd för kaplista och PDF.
+
+English: an editable 50-wire demo, including cut-list and PDF export.
+
 ## 0.2.7 — 2026-12-07
 
 - Markera en sträcka och rita ut ett utstick, eller välj Lägg till utstick med högerklick.
