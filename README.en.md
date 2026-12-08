@@ -1,35 +1,37 @@
-# HarnessLab
+<!-- Public product overview. See docs/ for the full manual. -->
 
-[Svenska](README.md) · **English**
+![HarnessLab, with a dimensioned wiring harness as the banner motif](assets/harnesslab.svg)
 
-**Draw the harness. Get the drawings and cut list to build it.**
+# From wiring harness to manufacturing documents
 
-HarnessLab is a web app for designing wiring harnesses, tracking wires, and preparing drawings and cut lists. It works on desktop, tablet, and mobile.
+Draw a harness, enter real measurements, and produce a cut list from the same project. Rearrange the drawing to make it easier to read without changing a single cut length.
 
-**[Open HarnessLab](https://harnesslab.zagonxx.workers.dev/)** · [Release notes](CHANGELOG.md)
+**[Open HarnessLab ↗](https://harnesslab.zagonxx.workers.dev/)** · [Read the manual](docs/manual.en.md) · [Svenska](README.md)
 
-## From drawing to cut list
+![HarnessLab with the 50-wire demo open: dimensioned branches, wire cards, and the wire panel](assets/editor-demo.webp)
 
-| Feature | What it does |
-| --- | --- |
-| **Draw and dimension** | Add points, segments, and branches with real dimensions in millimetres. Move points in the drawing without changing cut lengths. |
-| **Trace wires** | Set the wire ID, from/to points, colour, cross-section, and cutting allowance. Select a wire to trace its route or a segment to see which wires pass through it. |
-| **Keep drawings readable** | Choose what wire cards display. Preview an automatic layout without changing the physical dimensions of the harness. |
-| **Export for the workshop** | Create an A4 or A3 PDF with the cut list on separate sheets, or export the cut list as CSV. Save the complete harness as a `.hlab` project file. |
+*The app includes a 50-wire demo. Open it without an account and edit your own copy.*
 
-## Get started
+## What you can do
 
-1. **[Open the app](https://harnesslab.zagonxx.workers.dev/)**. Work locally without an account or open the 50-wire demo.
-2. Draw your harness, enter real segment lengths, and add wires between points.
-3. Check wire routes and preview the manufacturing drawing before exporting.
+**Draw and dimension.** Place points, segments, and branches. Enter the real lengths in millimetres independently of the drawing layout.
 
-### Where projects are saved
+**Trace each wire.** Select a wire to see its full route, or a segment to see which wires pass through it. Choose what information appears on the wire cards.
 
-- **Local:** Projects autosave in your current browser. Export a `.hlab` file to back up a project or move it to another device.
-- **Online:** An invite-only account lets you save private online projects and open them on other devices. Wait for **Saved online** before switching devices.
+**Hand off a drawing ready to build from.** Export a dimensioned PDF with the cut list on separate sheets, a CSV for spreadsheets, or the complete editable project as a `.hlab` file.
 
-The app is available in Swedish and English. To switch, go to **Settings → Language**.
+## Try it in a minute
 
-## About this repository
+1. **[Open the app](https://harnesslab.zagonxx.workers.dev/)** and choose **Open demo loom (50 wires)**.
+2. Select a wire from the list to trace its route through the harness.
+3. Open **PDF / print** to see how the drawing and cut list are laid out on separate sheets.
 
-This repository contains public documentation and release notes, not the application source code. Found an issue? [Report it on GitHub](https://github.com/ZaGOnXx/HarnessLab/issues).
+You can **work locally without an account**. With an invitation, you can also save **private online projects** and continue on another device.
+
+## Documentation
+
+- **[User manual](docs/manual.en.md):** drawing, dimensions, wires, saving, export, and troubleshooting.
+- **[Release notes](CHANGELOG.md):** what has changed in the app.
+- **[Report an issue](https://github.com/ZaGOnXx/HarnessLab/issues):** use the demo loom if you need to show how to reproduce a problem.
+
+*This public repository contains product information and documentation, not the application source code.*

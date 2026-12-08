@@ -1,0 +1,94 @@
+# HarnessLab user manual
+
+[English home](../README.en.md) · [Svensk handbok](manual.md) · [Open the app](https://harnesslab.zagonxx.workers.dev/)
+
+1. [Get started](#get-started)
+2. [Draw and dimension the harness](#draw-and-dimension-the-harness)
+3. [Add and trace wires](#add-and-trace-wires)
+4. [Keep the drawing readable](#keep-the-drawing-readable)
+5. [Save and move projects](#save-and-move-projects)
+6. [Export for manufacturing](#export-for-manufacturing)
+7. [Mobile, language, and shortcuts](#mobile-language-and-shortcuts)
+8. [Troubleshooting](#troubleshooting)
+
+## Get started
+
+Open the app and choose **Continue without an account** to work without an account. Use **File → Open demo loom (50 wires)** to explore a separate, editable demo project. On mobile, open **Menu** to find **File**. Choose **New project** to start with a blank drawing. Set the project name and revision under **File → Project properties** so they appear in the PDF.
+
+## Draw and dimension the harness
+
+1. Choose **Draw harness**. Place points and connect them with segments. Select a segment to enter its real length in millimetres.
+2. To create a branch, select a segment, choose **Draw harness**, and click where the branch should end. On a computer you can also right-click and choose **Add branch**.
+3. In the dimension dialog, choose which end to measure from, then enter the distance to the junction and the branch length. The two parts of the original segment retain its total length. One Undo removes the entire branch.
+
+> [!IMPORTANT]
+> The drawing is schematic. Moving a point does not change the segment's real length. Edit the dimension, not the point position, when the real measurement changes.
+
+## Add and trace wires
+
+Choose **Wires → Add wire**. Enter the start and end points, ID, colour, cross-section, and cutting allowance. On a computer, Ctrl/⌘-click two points before opening the form to prefill the endpoints.
+
+- Select a **wire** to highlight its full route.
+- Select a **segment** to see the wires that pass through it.
+- Select a **point or information card** to see wires that start or end there. In Select mode, click empty canvas to clear the filter.
+
+The cut length is the shortest connected route measured along the segments, plus the wire's cutting allowance. Example: 450 mm + 300 mm of segments + 100 mm allowance = **850 mm**. If the harness has a loop, check the highlighted route: the app chooses the shortest one using the entered lengths.
+
+## Keep the drawing readable
+
+- **View → Customize cards:** Choose fields, field order, density, and wire order. The preview updates immediately; the changes are applied when you save.
+- **Customize this card:** Override a single point's information card without affecting others. You can restore the project defaults for that card.
+- **View → Arrange drawing:** Compare **Before** with **Suggested** and select **Apply layout** if it is clearer. This moves points and cards without changing lengths, wires, or connections. In dense drawings, move individual cards by hand if needed.
+
+## Save and move projects
+
+| Mode | Where is the project? | How to move it |
+| --- | --- | --- |
+| **Local** | In the browser you used to draw it. No account is needed. | **File → Save project file (.hlab)**, then open the file on the other device. |
+| **Online** | Private to your account. Registration requires an invitation and email confirmation. | Sign in on the other device and open the project from **My projects**. |
+
+To bring a local project online, sign in, open **⋯** for it in **My projects**, and choose **Copy to my account**. The local original stays on your device. To download an online project, use its **⋯ → Project file (.hlab)** action.
+
+Online projects autosave about **1.5 seconds after your last change**. Wait for **Saved online** before closing the app or switching devices. If the connection drops, the latest edits are kept in a local recovery copy on that device. Reopen the project there to try syncing again. If there is a conflict, use **File → Save as local copy** to keep both versions and compare them.
+
+> [!TIP]
+> Export a `.hlab` file at important revisions. PDF and CSV are manufacturing outputs, not editable project backups.
+
+## Export for manufacturing
+
+| Format | Includes | Best for |
+| --- | --- | --- |
+| **PDF** | A4 or A3 drawing in portrait or landscape, with numbered pages and a cut list on separate sheets. | Assembly, review, and printing. |
+| **CSV** | Cut list with wire ID, from/to, colour, cross-section, and cut length. | Spreadsheets or further processing. |
+| **.hlab** | The complete editable project. | Backup, sharing, and further editing. |
+
+Choose **File → PDF / print** and set the paper size, orientation, and visible layers. **PDF card appearance** lets you configure the print cards without altering the drawing view. Choose **Preview / save PDF**, then save the file from your browser's print dialog. **File → Export cut list (CSV)** exports the full project regardless of which segment is selected.
+
+![Preview of the demo PDF's first sheet, with the drawing and revision](../assets/pdf-demo.webp)
+
+*The first sheet shows the drawing. The cut list starts on the next sheet.*
+
+Before building, check the revision, real dimensions, wire routes, and cutting allowances. Fix any disconnected wires before exporting manufacturing documents.
+
+## Mobile, language, and shortcuts
+
+On mobile, **My projects**, **Tools**, **Wires**, and **Menu** sit along the bottom. Pinch with two fingers to zoom and drag with two fingers to pan without moving any points. On desktop, the menus sit above the drawing. Choose **Settings → Language** to switch between Swedish and English on either device.
+
+| Action | Desktop |
+| --- | --- |
+| Draw / select / fit view | D / V / F |
+| Pan | Middle mouse button or Space + drag |
+| Open file / new project / save | Ctrl/⌘ + O / N / S |
+| Undo / redo | Ctrl/⌘ + Z / Ctrl/⌘ + Shift + Z |
+| Delete selection | Delete |
+
+## Troubleshooting
+
+- **A local project is missing:** Open the same browser and profile where it was created. If browser data was cleared, open the last exported `.hlab` backup.
+- **Changes don't appear on a second device:** Make sure the project is online and the original device shows **Saved online**. Reopen the project on the other device.
+- **The confirmation email never arrived:** Check your junk folder and make sure the address matches the invitation. If it still hasn't arrived, ask the person who invited you in a private channel.
+- **The PDF preview does not open:** Allow pop-ups for HarnessLab, then try again.
+- **The cut length looks wrong:** Check the segment dimensions, cutting allowance, and highlighted route.
+- **A wire blocks export:** Check that a continuous chain of segments joins its endpoints.
+
+[Report an issue on GitHub](https://github.com/ZaGOnXx/HarnessLab/issues). Include the app version, device, browser, and steps to reproduce it. Use the demo loom if possible. Do not post passwords, invitation codes, or private project files in public issues.

@@ -1,35 +1,37 @@
-# HarnessLab
+<!-- Publik projektpresentation. Den fullständiga guiden finns i docs/. -->
 
-**Svenska** · [English](README.en.md)
+![HarnessLab, med en måttsatt kabelstam som grafiskt motiv](assets/harnesslab.svg)
 
-**Rita kabelstammen. Ta fram underlaget för att bygga den.**
+# Från kabelstam till tillverkningsunderlag
 
-HarnessLab är en webbapp för att rita kabelstammar, hålla ordning på kablar och ta fram ritningar och kaplistor. Den fungerar på dator, surfplatta och mobil.
+Rita en kabelstam, lägg in verkliga mått och få en kaplista ur samma projekt. Du kan flytta runt ritningen för att göra den mer läsbar utan att ändra en enda kaplängd.
 
-**[Öppna HarnessLab](https://harnesslab.zagonxx.workers.dev/)** · [Versionshistorik](CHANGELOG.md)
+**[Öppna HarnessLab ↗](https://harnesslab.zagonxx.workers.dev/)** · [Läs handboken](docs/manual.md) · [English](README.en.md)
 
-## Från ritning till kaplista
+![HarnessLab med 50-kabeldemon öppen: rityta med måttsatta förgreningar, kabelkort och kabelpanelen till höger](assets/editor-demo.webp)
 
-| Funktion | Så fungerar det |
-| --- | --- |
-| **Rita och måttsätt** | Lägg ut punkter, segment och utstick med verkliga mått i millimeter. Flytta punkterna i ritningen utan att ändra kaplängderna. |
-| **Följ kablarna** | Ange märkning, Från/Till, färg, area och kapmån. Välj en kabel för att se dess väg eller ett segment för att se vilka kablar som passerar. |
-| **Gör ritningen läsbar** | Välj vad kabelkorten ska visa. Förhandsgranska en automatisk layout utan att ändra stammens fysiska mått. |
-| **Exportera till verkstaden** | Skapa PDF i A4 eller A3 med kaplistan på egna blad, eller exportera kaplistan som CSV. En komplett stam kan sparas som `.hlab`. |
+*Demostammen med 50 kablar finns i appen. Du kan öppna den utan konto och redigera en egen kopia.*
 
-## Kom igång
+## Vad du kan göra
 
-1. **[Öppna appen](https://harnesslab.zagonxx.workers.dev/)**. Du kan rita lokalt utan konto eller öppna demostammen med 50 kablar.
-2. Rita stammen, skriv in segmentens verkliga längder och lägg till kablar mellan punkterna.
-3. Kontrollera kabelvägarna och förhandsgranska tillverkningsunderlaget innan du exporterar.
+**Rita och måttsätt.** Lägg ut punkter, segment och utstick. Ange de verkliga längderna i millimeter, oberoende av hur ritningen ligger på skärmen.
 
-### Så sparas projekten
+**Följ varje kabel.** Markera en kabel för att se hela vägen. Markera ett segment för att se vad som passerar. Välj vilka uppgifter som syns på informationskorten.
 
-- **Lokalt:** Projektet autosparas i den webbläsare du använder. Exportera en `.hlab`-fil för att ha en säkerhetskopia eller flytta projektet till en annan enhet.
-- **Online:** Med ett konto via inbjudan kan du spara privata onlineprojekt och öppna dem på andra enheter. Vänta tills appen visar **Sparat online** innan du byter enhet.
+**Lämna över ett byggunderlag.** Exportera en måttsatt PDF-ritning med kaplistan på egna blad, CSV för kalkylblad eller hela det redigerbara projektet som `.hlab`.
 
-Appen finns på svenska och engelska. Språk ändras under **Inställningar → Språk**.
+## Prova på en minut
 
-## Om det här repot
+1. **[Öppna appen](https://harnesslab.zagonxx.workers.dev/)** och välj **Öppna demostam (50 kablar)**.
+2. Välj en kabel i listan för att se dess väg genom stammen.
+3. Öppna **PDF / utskrift** för att se ritningen och kaplistan var för sig.
 
-Här finns publik dokumentation och versionshistorik. Appens källkod ingår inte. Hittat något som skaver? [Rapportera det på GitHub](https://github.com/ZaGOnXx/HarnessLab/issues).
+Du kan arbeta **lokalt utan konto**. Med en inbjudan kan du också spara **privata onlineprojekt** och fortsätta på en annan enhet.
+
+## Dokumentation
+
+- **[Användarhandbok](docs/manual.md):** ritning, måttsättning, kablar, sparning, export och felsökning.
+- **[Versionshistorik](CHANGELOG.md):** vad som har ändrats i appen.
+- **[Rapportera ett problem](https://github.com/ZaGOnXx/HarnessLab/issues):** använd gärna demostammen när du beskriver felet.
+
+*Det här publika repot innehåller produktinformation och dokumentation, inte appens källkod.*
