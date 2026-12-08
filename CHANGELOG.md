@@ -1,5 +1,12 @@
 # Versionshistorik / Release notes
 
+## 0.5.0 — 2026-12-08
+
+Sparad ångrahistorik och namngivna revisioner, materialberäkning från verkliga mått, separat digital kaplista, säker projektdelning och enhetliga projektkort. Mobilens safe area och 56 px navigation bevaras.
+
+English: persistent undo/redo and named checkpoints, physical material calculations, revision-specific production checklists, secure project roles and consistent project cards. See the updated manuals for details.
+
+
 ## 0.2.15 — 2026-12-08
 
 - Privata onlineprojekt med konto via inbjudan, autosparning och skydd mot att en äldre version skriver över en nyare.

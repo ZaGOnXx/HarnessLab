@@ -35,3 +35,11 @@ You can **work locally without an account**. With an invitation, you can also sa
 - **[Report an issue](https://github.com/ZaGOnXx/HarnessLab/issues):** use the demo loom if you need to show how to reproduce a problem.
 
 *This public repository contains product information and documentation, not the application source code.*
+
+## New in 0.5.0
+
+- **Edit → History and revisions:** persistent undo/redo with timestamps and change categories. Restore appends a new edit after the newest work, including redo states, and can itself be undone. Up to 100 edits within the journal budget. Named checkpoints are separate (up to 25 within the project payload budget) and are never pruned with ordinary history.
+- **File → Materials:** physical segment dimensions determine cable/harness lengths, quantities by colour/cross-section and cables per segment. Allowance and purchasing waste are separate. Select sleeve/conduit per segment. Export separate CSV/PDF or include material sheets in PDF settings.
+- **File → Production:** digital cut list with search/filter/sort/group, progress and checkoffs. Select a cable to show its route. Status is separate from construction data and tied to the manufacturing revision; changed cable dimensions create a fresh checklist.
+- **File → Share project**, or the project action menu: owners grant registered accounts editor/manufacturer/viewer access and can change or revoke permissions. The database enforces permissions. Concurrent design updates cause a conflict instead of silent overwrite; the device recovery copy is retained.
+- Consistent project metadata and sorting by modification date/name/status. Signed-in work uses cloud projects and reopens the latest project. Local projects belong to guest mode. Existing 56 px mobile navigation and iOS safe-area behaviour are retained.

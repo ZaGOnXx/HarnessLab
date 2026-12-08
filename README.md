@@ -35,3 +35,11 @@ Du kan arbeta **lokalt utan konto**. Med en inbjudan kan du också spara **priva
 - **[Rapportera ett problem](https://github.com/ZaGOnXx/HarnessLab/issues):** använd gärna demostammen när du beskriver felet.
 
 *Det här publika repot innehåller produktinformation och dokumentation, inte appens källkod.*
+
+## Nytt i 0.5.0
+
+- **Redigera → Historik och revisioner:** sparad ångra/gör om med tider och ändringstyper. Återställning läggs efter det senaste arbetet, inklusive gör om-steg, och kan själv ångras. Upp till 100 ändringar inom historikbudgeten. Namngivna revisionspunkter sparas separat, upp till 25 inom projektets utrymme, och tas inte bort när vanlig historik åldras.
+- **Arkiv → Materialöversikt:** verkliga segmentmått ligger till grund för kabellängd, stamlängd, kabelåtgång per färg/area och antal kablar per segment. Kapmån och inköpsspill är separata. Välj skyddsslang/skyddsrör per segment. Exportera separat CSV/PDF eller inkludera material i PDF-inställningarna.
+- **Arkiv → Tillverkning:** digital kaplista med sökning, filtrering, sortering, gruppering, progress och avbockning. Välj en kabel för att visa vägen. Status hålls separat från konstruktionen och gäller den aktuella tillverkningsrevisionen; ändrade kabelmått ger en ny lista.
+- **Arkiv → Dela projekt**, eller trepunktsmenyn: ägaren ger registrerade konton behörighet som redigerare, tillverkare eller läsare och kan ändra/återkalla åtkomst. Databasen kontrollerar behörigheterna. Samtidiga konstruktionsändringar ger en konflikt, utan tyst överskrivning; återställningskopian finns kvar på enheten.
+- Enhetliga projektkort med status och sortering efter datum, namn eller status. Inloggat arbete använder molnprojekt och återöppnar senaste projektet. Lokala projekt hör till gästläget. Mobilens 56 px navigering och iOS safe area bevaras.
