@@ -1,5 +1,15 @@
 # Versionshistorik / Release notes
 
+## 0.5.2 — 2026-12-09
+
+- Namnbyte från projektöversikten bevarar ångrahistoriken, även efter omladdning, lokalt och i molnet.
+- Kopior behåller användbar historik med egen projektidentitet.
+- Tydligare vägledning vid sparningskonflikt eller återkallad skrivrättighet. Återställningskopian behålls.
+- 30 modelltester och 77 webbläsartester godkända lokalt.
+
+English: project-menu renames and copies retain history correctly; clearer recovery instructions for changed cloud versions or revoked write access. No additional backend requests or layout changes.
+
+
 ## 0.5.1 — 2026-12-09
 
 - Korrekt numerisk sortering av decimalvärden i tillverkningslistan.
