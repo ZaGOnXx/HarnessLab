@@ -1,5 +1,15 @@
 # Versionshistorik / Release notes
 
+## 0.5.3 — 2026-12-09
+
+- Kompakt historik med tydliga tidpunkter, markerat aktuellt läge och lättåtkomlig stängknapp.
+- Namngivna revisioner och ändringshistorik visas separat. Återställning bevarar senare arbete.
+- Synliga rubriker för sökning, filtrering, sortering och gruppering i tillverkningsläget.
+- 30 modelltester och 83 webbläsartester godkända lokalt, inklusive långa listor på svenska och engelska i tre skärmbredder.
+
+English: compact, scrollable history with a fixed header and clearer current-state metadata; visibly labelled responsive production controls. No database changes or additional backend requests. Existing mobile navigation is preserved.
+
+
 ## 0.5.2 — 2026-12-09
 
 - Namnbyte från projektöversikten bevarar ångrahistoriken, även efter omladdning, lokalt och i molnet.
