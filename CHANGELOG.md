@@ -1,5 +1,15 @@
 # Versionshistorik / Release notes
 
+## 0.5.1 — 2026-12-09
+
+- Korrekt numerisk sortering av decimalvärden i tillverkningslistan.
+- Tåligare historik och lagringsgränser som räknar UTF-8-byte.
+- Ägarens verkliga delningsflöde verifierat i databasen.
+- 29 modelltester och 76 webbläsartester godkända lokalt.
+
+English: correct decimal sorting, resilient history metadata and UTF-8 storage limits. The real owner sharing lifecycle is verified. Existing layout and mobile navigation remain unchanged.
+
+
 ## 0.5.0 — 2026-12-08
 
 Sparad ångrahistorik och namngivna revisioner, materialberäkning från verkliga mått, separat digital kaplista, säker projektdelning och enhetliga projektkort. Mobilens safe area och 56 px navigation bevaras.
