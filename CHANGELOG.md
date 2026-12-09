@@ -1,5 +1,16 @@
 # Versionshistorik / Release notes
 
+## 0.5.7 — 2026-12-09
+
+- Sena svar från molnsparning kan inte längre radera en nyare återställningskopia vid utloggning eller arbete i flera flikar.
+- Vid versionskonflikt finns Arkiv → Spara som nytt molnprojekt. Den befintliga molnversionen och ditt arbetes historik bevaras.
+- Avbruten eller misslyckad kopiering behåller återställningskopian så att du kan försöka igen.
+- 32 modelltester och 127 webbläsartester godkända lokalt, inklusive omladdning före autosparning och förlorade sparbekräftelser.
+- Inga databas- eller RLS-ändringar och inga extra anrop vid vanlig autosparning.
+
+English: cloud-save acknowledgements only clear their own recovery draft. Queued edits preserve newer cross-tab drafts, while conflicts can be recovered into a separate cloud project without overwriting existing server work. Recovery creation is explicit and retryable.
+
+
 ## 0.5.6 — 2026-12-09
 
 - Fixat samtidig avbockning i tillverkningsläget: varje kabel förblir låst tills dess egen sparning är klar.
