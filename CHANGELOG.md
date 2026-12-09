@@ -1,5 +1,16 @@
 # Versionshistorik / Release notes
 
+## 0.5.5 — 2026-12-09
+
+- Kortinställningar följer samma dialogupplägg, med tydligare pilar och sparknappar som är lätta att nå.
+- Tangentbordsfokus följer fältet vid omordning. Stäng och Avbryt lämnar projektet orört.
+- Delning visar laddning, sparresultat och fel direkt i rutan; mottagaruppgifterna behålls vid fel.
+- Dubbla behörighetsändringar blockeras under pågående begäran. Avvisade rolländringar återgår till tidigare roll.
+- 30 modelltester och 107 webbläsartester godkända lokalt. Inga databas- eller RLS-ändringar.
+
+English: consistent card appearance and sharing dialogs, accessible ordering controls, fixed feedback, retryable read errors and safe handling of rejected or duplicate sharing requests. Normal-path backend request counts are unchanged.
+
+
 ## 0.5.4 — 2026-12-09
 
 - Enhetliga dialoger för projektegenskaper, material och PDF med fast rubrik och åtgärdsfält.
