@@ -1,5 +1,16 @@
 # Versionshistorik / Release notes
 
+## 0.5.4 — 2026-12-09
+
+- Enhetliga dialoger för projektegenskaper, material och PDF med fast rubrik och åtgärdsfält.
+- Export- och sparknappar hålls synliga även när innehållet är långt eller skärmen låg.
+- Tydliga pappersinställningar, bättre tangentbordsstöd och felmeddelande direkt vid tomt projektnamn.
+- Materialinställningar behåller valt segment och position efter sparning. Skrivskyddade roller får endast läsa/exportera.
+- 30 modelltester och 91 webbläsartester godkända lokalt. Mobilnavigeringen är oförändrad.
+
+English: consistent project/material/PDF dialogs with scrollable content and fully visible action bars, labelled print settings, keyboard submission and inline name validation. Material edits preserve selection and focus. No database changes or additional backend requests.
+
+
 ## 0.5.3 — 2026-12-09
 
 - Kompakt historik med tydliga tidpunkter, markerat aktuellt läge och lättåtkomlig stängknapp.
