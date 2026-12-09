@@ -1,5 +1,16 @@
 # Versionshistorik / Release notes
 
+## 0.5.6 — 2026-12-09
+
+- Fixat samtidig avbockning i tillverkningsläget: varje kabel förblir låst tills dess egen sparning är klar.
+- Misslyckade ändringar återställer endast berörd kabel och visar ett tydligt felmeddelande.
+- Färre upprepade beräkningar av samma fysiska kabelväg i material- och tillverkningsläget.
+- Stresstester med 1 000 kablar samt webbläsarflöden med 500 kablar, sparad historik och omladdning.
+- 32 modelltester och 117 webbläsartester godkända lokalt. Inga databasändringar eller fler backendanrop.
+
+English: independently locked production writes prevent out-of-order status changes, failed requests roll back per cable, and route results are reused within read-only calculation snapshots. Physical dimensions and history remain intact under larger project regression tests.
+
+
 ## 0.5.5 — 2026-12-09
 
 - Kortinställningar följer samma dialogupplägg, med tydligare pilar och sparknappar som är lätta att nå.
