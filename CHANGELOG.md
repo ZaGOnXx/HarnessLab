@@ -1,5 +1,16 @@
 # Versionshistorik / Release notes
 
+## 0.5.8 — 2026-12-09
+
+- Punktnamn är unika inom varje stam. Samma namn med olika stora bokstäver, extra blanksteg eller likvärdig Unicode-stavning blockeras direkt i namnrutan.
+- Äldre projekt med dubbla namn öppnas med numrerade tillägg, exempelvis Pump (2), utan ändrade punkt-ID:n, kabelkopplingar eller mått.
+- Sparad ångra/gör om-historik migreras. Giltig historik följer med vid export och återimport av projektfiler även när visningsinställningar läggs till.
+- 38 modelltester och 131 webbläsartester godkända lokalt. Svenska och engelska samt mobil och dator testade.
+- Inga databasändringar eller fler backendanrop.
+
+English: unique point names with inline duplicate validation, safe normalization of legacy names and preserved cable identities/physical dimensions. Saved history survives name migration and exported display settings. Named revision originals are preserved.
+
+
 ## 0.5.7 — 2026-12-09
 
 - Sena svar från molnsparning kan inte längre radera en nyare återställningskopia vid utloggning eller arbete i flera flikar.
