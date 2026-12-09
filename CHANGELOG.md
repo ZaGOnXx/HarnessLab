@@ -1,5 +1,18 @@
 # Versionshistorik / Release notes
 
+## 0.5.10 — 2026-12-09
+
+- Separata nummerserier för punkter (N1, N2…), segment (E1, E2…) och automatiska kabelmärkningar (W001, W002…). Befintliga ID:n, namn och kabelvägar bevaras.
+- 41 av 42 modelltester godkända i senaste körningen för denna version. Ett äldre test för punktnumrering behöver anpassas; webbläsartesterna kördes inte i den körningen.
+
+English: independent node, edge and automatic wire-mark sequences. Existing identities and cable routes are retained. Validation for this release is not yet complete (41/42 model tests passed).
+
+## 0.5.9 — 2026-12-09
+
+- Rättad behörighetsregel för att skapa molnprojekt samt tydligare felmeddelanden på svenska och engelska. Databasens test av att skapa och återöppna projekt som inloggad medlem godkändes.
+
+English: corrected project-creation permissions and clearer bilingual errors. Authenticated database creation and reopening regression passed.
+
 ## 0.5.8 — 2026-12-09
 
 - Punktnamn är unika inom varje stam. Samma namn med olika stora bokstäver, extra blanksteg eller likvärdig Unicode-stavning blockeras direkt i namnrutan.

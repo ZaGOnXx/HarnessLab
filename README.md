@@ -43,3 +43,8 @@ Du kan arbeta **lokalt utan konto**. Med en inbjudan kan du också spara **priva
 - **Arkiv → Tillverkning:** digital kaplista med sökning, filtrering, sortering, gruppering, progress och avbockning. Välj en kabel för att visa vägen. Status hålls separat från konstruktionen och gäller den aktuella tillverkningsrevisionen; ändrade kabelmått ger en ny lista.
 - **Arkiv → Dela projekt**, eller trepunktsmenyn: ägaren ger registrerade konton behörighet som redigerare, tillverkare eller läsare och kan ändra/återkalla åtkomst. Databasen kontrollerar behörigheterna. Samtidiga konstruktionsändringar ger en konflikt, utan tyst överskrivning; återställningskopian finns kvar på enheten.
 - Enhetliga projektkort med status och sortering efter datum, namn eller status. Inloggat arbete använder molnprojekt och återöppnar senaste projektet. Lokala projekt hör till gästläget. Mobilens 56 px navigering och iOS safe area bevaras.
+
+
+## Punkt- och kabelnummer (från 0.5.10)
+
+N står för Node (punkt), E för Edge (segment) och W för Wire (kabel). Nya punkter, segment och automatiska kabelmärkningar har separata nummerserier. Befintliga namn och ID:n ändras inte. Ett redan upptaget punktnamn hoppas över. Kabelns interna UUID är oberoende av dess synliga märkning.
