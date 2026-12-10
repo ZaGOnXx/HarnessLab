@@ -1,6 +1,6 @@
 # HarnessLab – användarhandbok
 
-[Svenska startsidan](../README.md) · [English manual](manual.en.md) · [Öppna appen](https://harnesslab.zagonxx.workers.dev/)
+[Svenska startsidan](../README.md) · [English manual](manual.en.md) · [Öppna appen](https://harnesslab.app/)
 
 1. [Kom igång](#kom-igång)
 2. [Rita och måttsätt stammen](#rita-och-måttsätt-stammen)
