@@ -6,7 +6,7 @@
 
 Draw a harness, enter real measurements, and produce a cut list from the same project. Rearrange the drawing to make it easier to read without changing a single cut length.
 
-**[Open HarnessLab ↗](https://harnesslab.zagonxx.workers.dev/)** · [Read the manual](docs/manual.en.md) · [Svenska](README.md)
+**[Open HarnessLab ↗](https://harnesslab.app/)** · [Read the manual](docs/manual.en.md) · [Svenska](README.md)
 
 ![HarnessLab with the 50-wire demo open: dimensioned branches, wire cards, and the wire panel](assets/editor-demo.webp)
 
@@ -22,7 +22,7 @@ Draw a harness, enter real measurements, and produce a cut list from the same pr
 
 ## Try it in a minute
 
-1. **[Open the app](https://harnesslab.zagonxx.workers.dev/)** and choose **Open demo loom (50 wires)**.
+1. **[Open the app](https://harnesslab.app/)** and choose **Open demo loom (50 wires)**.
 2. Select a wire from the list to trace its route through the harness.
 3. Open **PDF / print** to see how the drawing and cut list are laid out on separate sheets.
 
