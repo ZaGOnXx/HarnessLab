@@ -6,7 +6,7 @@
 
 Rita en kabelstam, lägg in verkliga mått och få en kaplista ur samma projekt. Du kan flytta runt ritningen för att göra den mer läsbar utan att ändra en enda kaplängd.
 
-**[Öppna HarnessLab ↗](https://harnesslab.zagonxx.workers.dev/)** · [Läs handboken](docs/manual.md) · [English](README.en.md)
+**[Öppna HarnessLab ↗](https://harnesslab.app/)** · [Läs handboken](docs/manual.md) · [English](README.en.md)
 
 ![HarnessLab med 50-kabeldemon öppen: rityta med måttsatta förgreningar, kabelkort och kabelpanelen till höger](assets/editor-demo.webp)
 
@@ -22,7 +22,7 @@ Rita en kabelstam, lägg in verkliga mått och få en kaplista ur samma projekt.
 
 ## Prova på en minut
 
-1. **[Öppna appen](https://harnesslab.zagonxx.workers.dev/)** och välj **Öppna demostam (50 kablar)**.
+1. **[Öppna appen](https://harnesslab.app/)** och välj **Öppna demostam (50 kablar)**.
 2. Välj en kabel i listan för att se dess väg genom stammen.
 3. Öppna **PDF / utskrift** för att se ritningen och kaplistan var för sig.
 
