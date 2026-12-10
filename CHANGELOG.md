@@ -1,5 +1,12 @@
 # Versionshistorik / Release notes
 
+## 0.5.44 — 2026-12-10
+
+- Sökrubrik, beskrivning, kanonisk adress, logotyp som sökikon och webbplatskarta för harnesslab.app.
+- Search Console-verifiering återstår. harnesslab.se är ännu inte kopplad.
+
+English: search metadata, canonical URL, branded favicon and sitemap. Search Console verification is pending; the .se domain is not connected yet.
+
 ## 0.5.43 — 2026-12-10
 
 - Säkrare återställning av lokala projekt, historik och skadade molnkopior. Giltiga konstruktioner och ursprungliga säkerhetskopior behålls.
