@@ -1,6 +1,6 @@
 # HarnessLab user manual
 
-[English home](../README.en.md) · [Svensk handbok](manual.md) · [Open the app](https://harnesslab.zagonxx.workers.dev/)
+[English home](../README.en.md) · [Svensk handbok](manual.md) · [Open the app](https://harnesslab.app/)
 
 1. [Get started](#get-started)
 2. [Draw and dimension the harness](#draw-and-dimension-the-harness)
