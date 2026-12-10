@@ -48,3 +48,14 @@ You can **work locally without an account**. With an invitation, you can also sa
 ## Point and wire numbering (from 0.5.10)
 
 N means Node, E means Edge (segment), and W means Wire. New points, segments and automatic wire marks use separate number sequences. Existing names and identifiers are not renumbered. Reserved point names are skipped. A wire's internal UUID is independent of its visible mark.
+
+
+## New in 0.5.43
+
+- Safer guest recovery: isolate damaged project entries, retain valid designs, and download original backups or restore separate copies.
+- Invalid historical states cannot replace the construction through Undo/Redo.
+- Failed cloud saves remain pending and retry with bounded backoff. Logout and project switches do not silently continue after a failed final save.
+- Improved touch activation after panning, two-line project names and a compact tablet menubar. Existing 56 px mobile navigation and iOS safe-area behaviour are retained.
+- 49 model tests, 174 browser workflows and the production build passed locally. Physical iPhone/PWA verification remains a device check.
+
+PDF export is a locally generated vector file. The in-app preview displays that same file with bounded memory; its display buffer does not change the PDF file quality.

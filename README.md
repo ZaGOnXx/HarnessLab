@@ -48,3 +48,14 @@ Du kan arbeta **lokalt utan konto**. Med en inbjudan kan du också spara **priva
 ## Punkt- och kabelnummer (från 0.5.10)
 
 N står för Node (punkt), E för Edge (segment) och W för Wire (kabel). Nya punkter, segment och automatiska kabelmärkningar har separata nummerserier. Befintliga namn och ID:n ändras inte. Ett redan upptaget punktnamn hoppas över. Kabelns interna UUID är oberoende av dess synliga märkning.
+
+
+## Nytt i 0.5.43
+
+- Säkrare lokal återställning: skadade projektposter isoleras, giltiga stammar behålls och säkerhetskopior kan laddas ned eller återställas som separata kopior.
+- Ogiltiga historiska tillstånd kan inte ersätta konstruktionen via Ångra/Gör om.
+- Misslyckad molnsparning behålls och försöker igen med begränsad väntetid. Utloggning och projektbyte fortsätter inte tyst efter ett misslyckat sista sparförsök.
+- Förbättrade pektryck efter panorering, två rader för långa projektnamn och en kompakt menyrad på surfplatta. Mobilens 56 px navigering och iOS safe area behålls.
+- 49 modelltester, 174 webbläsarflöden och produktionsbygget godkända lokalt. Faktisk iPhone/PWA behöver fortsatt kontrolleras på enheten.
+
+PDF-exporten är en vektorfil som skapas lokalt. Förhandsvisningen visar samma fil med begränsad minnesåtgång; visningsbufferten ändrar inte PDF-filens kvalitet.

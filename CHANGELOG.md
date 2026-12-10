@@ -1,5 +1,23 @@
 # Versionshistorik / Release notes
 
+## 0.5.43 — 2026-12-10
+
+- Säkrare återställning av lokala projekt, historik och skadade molnkopior. Giltiga konstruktioner och ursprungliga säkerhetskopior behålls.
+- Sparfel behålls i kön med högst två automatiska återförsök (efter 3/10 sekunder). Återanslutning och ett nytt uttryckligt sparförsök kan försöka igen. Normal autosparning använder fortsatt 1,5 sekunders väntetid.
+- Rättat pekflöde efter panorering och långtryck. Kontroller aktiveras en gång per tryck.
+- Långa projektnamn får eget utrymme före trepunktsmenyn. Surfplattans menyrad överlappar inte längre projektuppgifterna.
+- 49 modelltester, 174 Chromium-flöden och produktionsbygget godkända lokalt; 17 berörda flöden omkörda efter sista text-/ikonjusteringarna. Inga databasändringar, nya betaltjänster eller krav på gröna tester före publicering.
+
+English: safer isolated guest recovery, validated undo/redo states, explicit recovery of unreadable cloud drafts, retained failed saves with bounded retries, reliable touch activation and compact responsive layout. No database migration or publishing gate. Physical iPhone/PWA remains a device check.
+
+## 0.5.11–0.5.42 — 2026-12-10
+
+- Kompaktare historik, förbättrade kabelkort och kortlinjer, mobilmenyer och pekmarkering.
+- Lokal vektor-PDF med egen förhandsvisning, begränsad visningsbuffert och bibehållen vektorkvalitet i exportfilen.
+- Centrerade verktygsikoner och automatisk placering av punktnamn runt ritningens innehåll.
+
+English: improved cards/history, card leaders, mobile menus and touch targeting; local vector PDF and in-app preview; toolbar alignment and automatic point-name placement.
+
 ## 0.5.10 — 2026-12-09
 
 - Separata nummerserier för punkter (N1, N2…), segment (E1, E2…) och automatiska kabelmärkningar (W001, W002…). Befintliga ID:n, namn och kabelvägar bevaras.
