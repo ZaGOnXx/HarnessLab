@@ -6,7 +6,7 @@
 
 Draw a harness, enter real measurements, and produce a cut list from the same project. Rearrange the drawing to make it easier to read without changing a single cut length.
 
-**[Open HarnessLab ↗](https://harnesslab.app/)** · [Read the manual](docs/manual.en.md) · [Svenska](README.md)
+**[Open HarnessLab ↗](https://harnesslab.app/)** · [Read the manual](docs/manual.en.md) · [Svenska](README.sv.md)
 
 ![HarnessLab with the 50-wire demo open: dimensioned branches, wire cards, and the wire panel](assets/editor-demo.webp)
 

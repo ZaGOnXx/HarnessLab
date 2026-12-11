@@ -1,61 +1,61 @@
-<!-- Publik projektpresentation. Den fullständiga guiden finns i docs/. -->
+<!-- Public product overview. See docs/ for the full manual. -->
 
-![HarnessLab, med en måttsatt kabelstam som grafiskt motiv](assets/harnesslab.svg)
+![HarnessLab, with a dimensioned wiring harness as the banner motif](assets/harnesslab.svg)
 
-# Från kabelstam till tillverkningsunderlag
+# From wiring harness to manufacturing documents
 
-Rita en kabelstam, lägg in verkliga mått och få en kaplista ur samma projekt. Du kan flytta runt ritningen för att göra den mer läsbar utan att ändra en enda kaplängd.
+Draw a harness, enter real measurements, and produce a cut list from the same project. Rearrange the drawing to make it easier to read without changing a single cut length.
 
-**[Öppna HarnessLab ↗](https://harnesslab.app/)** · [Läs handboken](docs/manual.md) · [English](README.en.md)
+**[Open HarnessLab ↗](https://harnesslab.app/)** · [Read the manual](docs/manual.en.md) · [Svenska](README.sv.md)
 
-![HarnessLab med 50-kabeldemon öppen: rityta med måttsatta förgreningar, kabelkort och kabelpanelen till höger](assets/editor-demo.webp)
+![HarnessLab with the 50-wire demo open: dimensioned branches, wire cards, and the wire panel](assets/editor-demo.webp)
 
-*Demostammen med 50 kablar finns i appen. Du kan öppna den utan konto och redigera en egen kopia.*
+*The app includes a 50-wire demo. Open it without an account and edit your own copy.*
 
-## Vad du kan göra
+## What you can do
 
-**Rita och måttsätt.** Lägg ut punkter, segment och utstick. Ange de verkliga längderna i millimeter, oberoende av hur ritningen ligger på skärmen.
+**Draw and dimension.** Place points, segments, and branches. Enter the real lengths in millimetres independently of the drawing layout.
 
-**Följ varje kabel.** Markera en kabel för att se hela vägen. Markera ett segment för att se vad som passerar. Välj vilka uppgifter som syns på informationskorten.
+**Trace each wire.** Select a wire to see its full route, or a segment to see which wires pass through it. Choose what information appears on the wire cards.
 
-**Lämna över ett byggunderlag.** Exportera en måttsatt PDF-ritning med kaplistan på egna blad, CSV för kalkylblad eller hela det redigerbara projektet som `.hlab`.
+**Hand off a drawing ready to build from.** Export a dimensioned PDF with the cut list on separate sheets, a CSV for spreadsheets, or the complete editable project as a `.hlab` file.
 
-## Prova på en minut
+## Try it in a minute
 
-1. **[Öppna appen](https://harnesslab.app/)** och välj **Öppna demostam (50 kablar)**.
-2. Välj en kabel i listan för att se dess väg genom stammen.
-3. Öppna **PDF / utskrift** för att se ritningen och kaplistan var för sig.
+1. **[Open the app](https://harnesslab.app/)** and choose **Open demo loom (50 wires)**.
+2. Select a wire from the list to trace its route through the harness.
+3. Open **PDF / print** to see how the drawing and cut list are laid out on separate sheets.
 
-Du kan arbeta **lokalt utan konto**. Med en inbjudan kan du också spara **privata onlineprojekt** och fortsätta på en annan enhet.
+You can **work locally without an account**. With an invitation, you can also save **private online projects** and continue on another device.
 
-## Dokumentation
+## Documentation
 
-- **[Användarhandbok](docs/manual.md):** ritning, måttsättning, kablar, sparning, export och felsökning.
-- **[Versionshistorik](CHANGELOG.md):** vad som har ändrats i appen.
-- **[Rapportera ett problem](https://github.com/ZaGOnXx/HarnessLab/issues):** använd gärna demostammen när du beskriver felet.
+- **[User manual](docs/manual.en.md):** drawing, dimensions, wires, saving, export, and troubleshooting.
+- **[Release notes](CHANGELOG.md):** what has changed in the app.
+- **[Report an issue](https://github.com/ZaGOnXx/HarnessLab/issues):** use the demo loom if you need to show how to reproduce a problem.
 
-*Det här publika repot innehåller produktinformation och dokumentation, inte appens källkod.*
+*This public repository contains product information and documentation, not the application source code.*
 
-## Nytt i 0.5.0
+## New in 0.5.0
 
-- **Redigera → Historik och revisioner:** sparad ångra/gör om med tider och ändringstyper. Återställning läggs efter det senaste arbetet, inklusive gör om-steg, och kan själv ångras. Upp till 100 ändringar inom historikbudgeten. Namngivna revisionspunkter sparas separat, upp till 25 inom projektets utrymme, och tas inte bort när vanlig historik åldras.
-- **Arkiv → Materialöversikt:** verkliga segmentmått ligger till grund för kabellängd, stamlängd, kabelåtgång per färg/area och antal kablar per segment. Kapmån och inköpsspill är separata. Välj skyddsslang/skyddsrör per segment. Exportera separat CSV/PDF eller inkludera material i PDF-inställningarna.
-- **Arkiv → Tillverkning:** digital kaplista med sökning, filtrering, sortering, gruppering, progress och avbockning. Välj en kabel för att visa vägen. Status hålls separat från konstruktionen och gäller den aktuella tillverkningsrevisionen; ändrade kabelmått ger en ny lista.
-- **Arkiv → Dela projekt**, eller trepunktsmenyn: ägaren ger registrerade konton behörighet som redigerare, tillverkare eller läsare och kan ändra/återkalla åtkomst. Databasen kontrollerar behörigheterna. Samtidiga konstruktionsändringar ger en konflikt, utan tyst överskrivning; återställningskopian finns kvar på enheten.
-- Enhetliga projektkort med status och sortering efter datum, namn eller status. Inloggat arbete använder molnprojekt och återöppnar senaste projektet. Lokala projekt hör till gästläget. Mobilens 56 px navigering och iOS safe area bevaras.
-
-
-## Punkt- och kabelnummer (från 0.5.10)
-
-N står för Node (punkt), E för Edge (segment) och W för Wire (kabel). Nya punkter, segment och automatiska kabelmärkningar har separata nummerserier. Befintliga namn och ID:n ändras inte. Ett redan upptaget punktnamn hoppas över. Kabelns interna UUID är oberoende av dess synliga märkning.
+- **Edit → History and revisions:** persistent undo/redo with timestamps and change categories. Restore appends a new edit after the newest work, including redo states, and can itself be undone. Up to 100 edits within the journal budget. Named checkpoints are separate (up to 25 within the project payload budget) and are never pruned with ordinary history.
+- **File → Materials:** physical segment dimensions determine cable/harness lengths, quantities by colour/cross-section and cables per segment. Allowance and purchasing waste are separate. Select sleeve/conduit per segment. Export separate CSV/PDF or include material sheets in PDF settings.
+- **File → Production:** digital cut list with search/filter/sort/group, progress and checkoffs. Select a cable to show its route. Status is separate from construction data and tied to the manufacturing revision; changed cable dimensions create a fresh checklist.
+- **File → Share project**, or the project action menu: owners grant registered accounts editor/manufacturer/viewer access and can change or revoke permissions. The database enforces permissions. Concurrent design updates cause a conflict instead of silent overwrite; the device recovery copy is retained.
+- Consistent project metadata and sorting by modification date/name/status. Signed-in work uses cloud projects and reopens the latest project. Local projects belong to guest mode. Existing 56 px mobile navigation and iOS safe-area behaviour are retained.
 
 
-## Nytt i 0.5.43
+## Point and wire numbering (from 0.5.10)
 
-- Säkrare lokal återställning: skadade projektposter isoleras, giltiga stammar behålls och säkerhetskopior kan laddas ned eller återställas som separata kopior.
-- Ogiltiga historiska tillstånd kan inte ersätta konstruktionen via Ångra/Gör om.
-- Misslyckad molnsparning behålls och försöker igen med begränsad väntetid. Utloggning och projektbyte fortsätter inte tyst efter ett misslyckat sista sparförsök.
-- Förbättrade pektryck efter panorering, två rader för långa projektnamn och en kompakt menyrad på surfplatta. Mobilens 56 px navigering och iOS safe area behålls.
-- 49 modelltester, 174 webbläsarflöden och produktionsbygget godkända lokalt. Faktisk iPhone/PWA behöver fortsatt kontrolleras på enheten.
+N means Node, E means Edge (segment), and W means Wire. New points, segments and automatic wire marks use separate number sequences. Existing names and identifiers are not renumbered. Reserved point names are skipped. A wire's internal UUID is independent of its visible mark.
 
-PDF-exporten är en vektorfil som skapas lokalt. Förhandsvisningen visar samma fil med begränsad minnesåtgång; visningsbufferten ändrar inte PDF-filens kvalitet.
+
+## New in 0.5.43
+
+- Safer guest recovery: isolate damaged project entries, retain valid designs, and download original backups or restore separate copies.
+- Invalid historical states cannot replace the construction through Undo/Redo.
+- Failed cloud saves remain pending and retry with bounded backoff. Logout and project switches do not silently continue after a failed final save.
+- Improved touch activation after panning, two-line project names and a compact tablet menubar. Existing 56 px mobile navigation and iOS safe-area behaviour are retained.
+- 49 model tests, 174 browser workflows and the production build passed locally. Physical iPhone/PWA verification remains a device check.
+
+PDF export is a locally generated vector file. The in-app preview displays that same file with bounded memory; its display buffer does not change the PDF file quality.
