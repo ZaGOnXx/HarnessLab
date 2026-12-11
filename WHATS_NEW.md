@@ -3,8 +3,9 @@
 [Open HarnessLab](https://harnesslab.app/) · [Product overview](README.md) · [Svenska](WHATS_NEW.sv.md)
 
 ## 0.6 — Accounts and internationalisation
-*11 December 2026 · Current verified version: 0.6.2*
+*11 December 2026 · Current verified version: 0.6.3*
 
+- A more compact project overview, dedicated account settings and a flag-based language selector.
 - English is now the default language for new visitors. Swedish remains available.
 - Reset a forgotten password by email.
 - Export your account data or request account deletion from the account menu.
