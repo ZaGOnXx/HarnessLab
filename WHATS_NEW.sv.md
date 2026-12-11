@@ -3,8 +3,9 @@
 [Öppna HarnessLab](https://harnesslab.app/) · [Produktöversikt](README.sv.md) · [English](WHATS_NEW.md)
 
 ## 0.6 — Konto och språk
-*11 december 2026 · Aktuell verifierad version: 0.6.2*
+*11 december 2026 · Aktuell verifierad version: 0.6.3*
 
+- Ny, kompakt projektöversikt med separat kontomeny och språkflaggor.
 - Engelska är nu standardspråk för nya besökare. Svenska finns kvar.
 - Återställ ett glömt lösenord via e-post.
 - Exportera dina kontouppgifter eller begär kontoradering via kontomenyn.
