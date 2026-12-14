@@ -1,6 +1,6 @@
 # HarnessLab – användarhandbok
 
-[Svenska startsidan](../README.md) · [English manual](manual.en.md) · [Öppna appen](https://harnesslab.app/)
+[Svenska startsidan](../README.sv.md) · [English manual](manual.en.md) · [Öppna appen](https://harnesslab.app/)
 
 1. [Kom igång](#kom-igång)
 2. [Rita och måttsätt stammen](#rita-och-måttsätt-stammen)
@@ -13,7 +13,7 @@
 
 ## Kom igång
 
-Öppna appen och välj **Fortsätt utan konto** om du inte vill logga in. Öppna **Arkiv → Öppna demostam (50 kablar)** för att prova på en separat, redigerbar demokopia. På mobilen hittar du **Arkiv** via **Meny**. Välj **Nytt projekt** för att börja med en tom ritning. Ange projektnamn och revision under **Arkiv → Projektegenskaper** så att de följer med till PDF:en.
+Öppna appen och välj **Öppna demostam (200 kablar)** för att prova en tillfällig exempelstam utan inloggning. Demon autosparas inte. Välj **Fortsätt lokalt** för att arbeta utan konto, eller logga in för att jobba med ett molnprojekt som du har tillgång till. Ange projektnamn och revision under projektegenskaper så att de följer med till PDF:en.
 
 ## Rita och måttsätt stammen
 
@@ -68,7 +68,9 @@ Online sparas projektet ungefär **1,5 sekunder efter sista ändringen**. Vänta
 
 Välj **Arkiv → PDF / utskrift**, ställ in pappersformat, orientering och synliga lager. **Kortutseende i PDF** ändrar utskriftskorten utan att ändra ritvyn. Välj **Förhandsgranska / spara PDF** och använd webbläsarens utskriftsdialog för att spara filen. **Arkiv → Exportera kaplista (CSV)** sparar hela projektets kaplista, oavsett vilket segment du har markerat.
 
-![Förhandsvisning av demostammens första PDF-blad, med ritning och revision](../assets/pdf-demo.webp)
+Välj **Classic** eller **Dark** för PDF:en oberoende av ritvyns tema. Spara en exportprofil om du vill återanvända inställningarna på samma enhet.
+
+![Tidigare exempel på en PDF-ritning med titel och revision](../assets/pdf-demo.webp)
 
 *Första bladet visar ritningen. Kaplistan börjar på nästa blad.*
 
@@ -76,7 +78,7 @@ Kontrollera före tillverkning: rätt revision, verkliga mått, kabelvägar och 
 
 ## Mobil, språk och kortkommandon
 
-På mobilen finns **Mina projekt**, **Verktyg**, **Kablar** och **Meny** nedtill. Nyp med två fingrar för att zooma och dra med två fingrar för att panorera utan att flytta punkterna. På datorn finns menyerna högst upp. **Inställningar → Språk** växlar mellan svenska och engelska på båda.
+På mobilen flyttar du den flytande ritverktygsraden med handtaget. Under **Fler verktyg** kan du växla riktning eller återställa placeringen. Stående och liggande läge sparar sina inställningar separat. I liggande läge öppnas panelerna ovanpå ritningen. Nyp för att zooma. På datorn ligger menyerna ovanför ritningen. Växla mellan svenska och engelska i språkinställningarna.
 
 | Åtgärd | Dator |
 | --- | --- |

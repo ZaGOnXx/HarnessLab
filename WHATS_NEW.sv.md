@@ -2,8 +2,15 @@
 
 [Öppna HarnessLab](https://harnesslab.app/) · [Produktöversikt](README.sv.md) · [English](WHATS_NEW.md)
 
+## December 2026 · Mobil ritvy, demostam och PDF-profiler
+
+- Flytta den flytande verktygsraden på mobilen. Placering och riktning sparas separat för stående och liggande läge.
+- I liggande läge ligger projektflikar och sparstatus ovanför ritningen. Panelerna öppnas ovanpå ritytan.
+- Prova demostammen med 200 kablar i fyra sammanhängande delar. Den öppnas utan konto och autosparas inte.
+- Spara återanvändbara PDF-exportprofiler på enheten. Välj Classic eller Dark oberoende av ritvyns tema, med vektorritning och kaplista på egna blad.
+
 ## 0.6 — Konto och språk
-*11 december 2026 · Aktuell verifierad version: 0.6.3*
+*11 december 2026*
 
 - Ny, kompakt projektöversikt med separat kontomeny och språkflaggor.
 - Engelska är nu standardspråk för nya besökare. Svenska finns kvar.
@@ -27,6 +34,6 @@
 - Rita, måttsätt och förgrena kabelstammar med oberoende fysiska mått.
 - Följ kabelvägar, organisera projekt och arbeta lokalt eller med ett inbjudet molnkonto.
 - Exportera PDF, CSV och redigerbara .hlab-projektfiler.
-- Prova den redigerbara demostammen med 50 kablar utan konto.
+- Den första demostammen med 50 kablar kunde öppnas utan konto.
 
 Här visas endast publicerade förbättringar för användare.

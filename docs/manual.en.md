@@ -1,6 +1,6 @@
 # HarnessLab user manual
 
-[English home](../README.en.md) · [Svensk handbok](manual.md) · [Open the app](https://harnesslab.app/)
+[English home](../README.md) · [Svensk handbok](manual.md) · [Open the app](https://harnesslab.app/)
 
 1. [Get started](#get-started)
 2. [Draw and dimension the harness](#draw-and-dimension-the-harness)
@@ -13,7 +13,7 @@
 
 ## Get started
 
-Open the app and choose **Continue without an account** to work without an account. Use **File → Open demo loom (50 wires)** to explore a separate, editable demo project. On mobile, open **Menu** to find **File**. Choose **New project** to start with a blank drawing. Set the project name and revision under **File → Project properties** so they appear in the PDF.
+Open the app and choose **Open demo loom (200 wires)** to explore a temporary example without signing in. The demo is not autosaved. Choose **Continue locally** to start working without an account, or sign in to work on an invited cloud project. Set the project name and revision in project properties so they appear in the PDF.
 
 ## Draw and dimension the harness
 
@@ -68,7 +68,9 @@ Online projects autosave about **1.5 seconds after your last change**. Wait for 
 
 Choose **File → PDF / print** and set the paper size, orientation, and visible layers. **PDF card appearance** lets you configure the print cards without altering the drawing view. Choose **Preview / save PDF**, then save the file from your browser's print dialog. **File → Export cut list (CSV)** exports the full project regardless of which segment is selected.
 
-![Preview of the demo PDF's first sheet, with the drawing and revision](../assets/pdf-demo.webp)
+Choose a **Classic** or **Dark** PDF theme independently of the editor theme. Save a reusable export profile to keep the current export settings on this device.
+
+![Earlier example of a PDF drawing with title and revision](../assets/pdf-demo.webp)
 
 *The first sheet shows the drawing. The cut list starts on the next sheet.*
 
@@ -76,7 +78,7 @@ Before building, check the revision, real dimensions, wire routes, and cutting a
 
 ## Mobile, language, and shortcuts
 
-On mobile, **My projects**, **Tools**, **Wires**, and **Menu** sit along the bottom. Pinch with two fingers to zoom and drag with two fingers to pan without moving any points. On desktop, the menus sit above the drawing. Choose **Settings → Language** to switch between Swedish and English on either device.
+On a phone, drag the floating drawing toolbar by its handle. Use **More tools** to change its direction or reset its position. Portrait and landscape remember their toolbar settings separately. In landscape, panels open over the drawing. Pinch to zoom. On desktop, the menus sit above the drawing. Use the language setting to switch between Swedish and English.
 
 | Action | Desktop |
 | --- | --- |

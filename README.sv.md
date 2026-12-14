@@ -1,39 +1,30 @@
-<!-- Publik projektpresentation. Den fullständiga guiden finns i docs/. -->
+<p align="center">
+  <a href="https://harnesslab.app/"><img src="assets/harnesslab.svg" alt="HarnessLabs logotyp bredvid en illustration av en kabelstam" width="100%"></a>
+</p>
 
-![HarnessLab, med en måttsatt kabelstam som grafiskt motiv](assets/harnesslab.svg)
+# HarnessLab · Kabelstams-CAD i webbläsaren
 
-# Från kabelstam till tillverkningsunderlag
+Rita en kabelstam, lägg in verkliga mått och ta fram en kaplista ur samma projekt. Flytta punkter och förgreningar på skärmen utan att ändra längderna som ska kapas.
 
-Rita en kabelstam, lägg in verkliga mått och få en kaplista ur samma projekt. Du kan flytta runt ritningen för att göra den mer läsbar utan att ändra en enda kaplängd.
+**[Öppna HarnessLab](https://harnesslab.app/)** · [Användarhandbok](docs/manual.md) · [Nyheter](WHATS_NEW.sv.md) · [English](README.md)
 
-**[Öppna HarnessLab ↗](https://harnesslab.app/)** · [Nyheter](WHATS_NEW.sv.md) · [Läs handboken](docs/manual.md) · [English](README.md)
+## Prova utan konto
 
-![HarnessLab med 50-kabeldemon öppen: rityta med måttsatta förgreningar, kabelkort och kabelpanelen till höger](assets/editor-demo.webp)
+1. Öppna appen och välj **Öppna demostam (200 kablar)**.
+2. Markera en kabel för att se hela vägen den går genom stammen.
+3. Förhandsgranska **PDF-ritningen och kaplistan** för att se underlaget som kan lämnas vidare till montering.
 
-*Demostammen med 50 kablar finns i appen. Du kan öppna den utan konto och redigera en egen kopia.*
+Välj **Fortsätt lokalt** om du vill börja med en egen ritning. Med en inbjudan kan du spara och dela molnprojekt.
 
-## Vad du kan göra
+## Från ritning till arbetsbänk
 
-**Rita och måttsätt.** Lägg ut punkter, segment och utstick. Ange de verkliga längderna i millimeter, oberoende av hur ritningen ligger på skärmen.
+- **Rita med verkliga mått.** Lägg till anslutningspunkter, segment och utstick. Ange fysiska längder i millimeter oavsett hur ritningen är möblerad.
+- **Följ och dokumentera kablarna.** Se dragningen för varje kabel och välj vad som visas på informationskorten.
+- **Förbered tillverkningen.** Exportera vektor-PDF med kaplistan på egna blad, CSV för kalkylblad eller ett redigerbart `.hlab`-projekt. Se materialåtgången och bocka av kablar i den digitala kaplistan.
+- **Jobba på dator eller mobil.** Flytta den flytande verktygsraden på mobilen och spara olika lägen i stående och liggande vy.
 
-**Följ varje kabel.** Markera en kabel för att se hela vägen. Markera ett segment för att se vad som passerar. Välj vilka uppgifter som syns på informationskorten.
+## Mer på GitHub
 
-**Lämna över ett byggunderlag.** Exportera en måttsatt PDF-ritning med kaplistan på egna blad, CSV för kalkylblad eller hela det redigerbara projektet som `.hlab`.
+[Rapportera ett problem](https://github.com/ZaGOnXx/HarnessLab/issues), gärna med demostammen. Lägg inte upp privata projektfiler eller inbjudningskoder.
 
-**Planera tillverkningen.** Beräkna materialåtgång, följ den digitala kaplistan, spara revisioner och dela molnprojekt med olika behörigheter.
-
-## Prova på en minut
-
-1. **[Öppna appen](https://harnesslab.app/)** och välj **Öppna demostam (50 kablar)**.
-2. Välj en kabel i listan för att se dess väg genom stammen.
-3. Öppna **PDF / utskrift** för att se ritningen och kaplistan var för sig.
-
-Du kan arbeta **lokalt utan konto**. Med en inbjudan kan du också spara **privata onlineprojekt** och fortsätta på en annan enhet.
-
-## Dokumentation
-
-- **[Användarhandbok](docs/manual.md):** ritning, måttsättning, kablar, sparning, export och felsökning.
-- **[Nyheter](WHATS_NEW.sv.md):** de viktigaste publicerade förbättringarna.
-- **[Rapportera ett problem](https://github.com/ZaGOnXx/HarnessLab/issues):** använd gärna demostammen när du beskriver felet.
-
-*Det här publika repot innehåller produktinformation och dokumentation, inte appens källkod.*
+Det här repot innehåller den publika dokumentationen. Appen körs på [harnesslab.app](https://harnesslab.app/).

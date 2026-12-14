@@ -2,8 +2,15 @@
 
 [Open HarnessLab](https://harnesslab.app/) · [Product overview](README.md) · [Svenska](WHATS_NEW.sv.md)
 
+## December 2026 · Phone workspace, demo and PDF profiles
+
+- Move the floating toolbar on a phone. Its position and direction are saved separately in portrait and landscape.
+- In landscape, keep project tabs and save status above the drawing. Panels open over the canvas.
+- Try the 200-wire demo, organised into four connected sections. It opens without an account and is not autosaved.
+- Save reusable PDF export profiles on your device. Choose Classic or Dark independently of the editor theme, with a vector drawing and cut list on separate sheets.
+
 ## 0.6 — Accounts and internationalisation
-*11 December 2026 · Current verified version: 0.6.3*
+*11 December 2026*
 
 - A more compact project overview, dedicated account settings and a flag-based language selector.
 - English is now the default language for new visitors. Swedish remains available.
@@ -27,6 +34,6 @@
 - Draw, dimension and branch harnesses with independent physical measurements.
 - Trace wires, organise projects in folders and work locally or with an invited cloud account.
 - Export PDF, CSV and editable .hlab project files.
-- Explore the editable 50-wire demo without an account.
+- Introduced the original 50-wire demo, available without an account.
 
 Only published, user-facing improvements are listed here.
